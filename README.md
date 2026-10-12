@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** For a current alternative, see [chat-ai-samples/flutter](https://github.com/GetStream/chat-ai-samples/tree/main/flutter).
+
 # flutter-conversational-ai
 Example of using Stream's Webhook and Huggingface's DialoGPT to Chat with an AI
 
